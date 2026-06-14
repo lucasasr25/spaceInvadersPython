@@ -1,0 +1,7 @@
+.venv/
+__pycache__/
+*.pyc
+space_invaders_1978_frame.ppm
+venv
+agents
+.agents
